@@ -1,8 +1,8 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'IntruderX',
-  description: 'Step-by-step solutions for PortSwigger Web Security Academy. Master offensive security with IntruderX.',
+  title: 'InterudeX',
+  description: 'Step-by-step solutions for PortSwigger Web Security Academy. Master offensive security with InterudeX.',
 };
 
 import Navbar from '../components/Navbar';

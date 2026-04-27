@@ -149,7 +149,7 @@ export default function Home() {
       <section id="showcase" className="container parallax-showcase">
         <FadeInOnScroll>
           <h2 style={{ fontSize: '3.5rem', marginBottom: '1rem', textAlign: 'center' }}>
-            How <span className="text-gradient">IntruderX</span> Works
+            How <span className="text-gradient">InterudeX</span> Works
           </h2>
           <p style={{ color: 'var(--text-secondary)', textAlign: 'center', maxWidth: '650px', margin: '0 auto 5rem auto', fontSize: '1.15rem' }}>
             We've engineered a learning experience that mirrors how professional security researchers think. 
@@ -252,7 +252,7 @@ export default function Home() {
             </h2>
             <p style={{ color: 'var(--text-secondary)', fontSize: '1.1rem', lineHeight: 1.8, marginBottom: '1.5rem' }}>
               We understand the frustration of staring at a lab for hours without progress. 
-              That's why every solution on IntruderX is written by practitioners who have 
+              That's why every solution on InterudeX is written by practitioners who have 
               completed these labs themselves — battle-tested, verified, and designed to teach 
               the "why" behind the "how".
             </p>

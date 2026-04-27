@@ -22,7 +22,7 @@ export default function Navbar() {
       <div className="container nav-container">
         <Link href="/" className="logo-link" onClick={() => setIsOpen(false)}>
           <Shield color="var(--accent-cyan)" size={32} />
-          <span className="logo-text">Intruder<span className="text-gradient">X</span></span>
+          <span className="logo-text">Interude<span className="text-gradient">X</span></span>
         </Link>
 
         {/* Desktop Nav */}
